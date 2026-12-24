@@ -10,5 +10,5 @@ ConvertFrom-StringData @'
 	OriginalDevValue = Tony Ison and Andrew Auret\nhttp://coreconfig.codeplex.com\nEric Siron\r\nhttp://www.altaro.com/blog
 	CurrentDev = New code by:
 	CurrentDevValue = GCCA.Inc\nhttp://www.gcca.com.tw/
-	ProjectURL = Project Updates and Details at http://jedi0605.github.io/Vanquisher/
+	ProjectURL = Project Updates and Details at https://github.com/jedi0605/Vanquisher
 '@

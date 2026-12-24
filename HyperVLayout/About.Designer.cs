@@ -54,7 +54,7 @@
             this.Website.Size = new System.Drawing.Size(300, 21);
             this.Website.TabIndex = 2;
             this.Website.TabStop = true;
-            this.Website.Text = "http://jedi0605.github.io/Vanquisher/";
+            this.Website.Text = "https://github.com/jedi0605/Vanquisher";
             this.Website.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.Website_LinkClicked);
             // 
             // shapeContainer1
